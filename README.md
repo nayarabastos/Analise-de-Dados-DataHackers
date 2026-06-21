@@ -14,15 +14,14 @@ Além de gerar insights sobre o cenário atual do mercado de TI brasileiro, o pr
 
 Visão geral dos principais indicadores da pesquisa, incluindo quantidade de respondentes, distribuição geográfica, participação feminina, pessoas não brancas e profissionais PCD.
 
-![](C:\Users\nayna\OneDrive\Documentos\Análise Data Hackers\imagens\dashboard-geral.jpg)
-
+![Dashboard Geral](imagens/dashboard-geral.jpg)
 ---
 
 ## Análise de Gênero
 
 Análise da representatividade feminina no mercado de tecnologia considerando escolaridade, senioridade e faixa salarial.
 
-![](C:\Users\nayna\OneDrive\Documentos\Análise Data Hackers\imagens\dashboard-genero.jpg)
+![Dashboard Genero](imagens/dashboard-genero.jpg)
 
 ---
 
@@ -30,7 +29,7 @@ Análise da representatividade feminina no mercado de tecnologia considerando es
 
 Investigação da distribuição étnica dos profissionais de tecnologia e sua relação com escolaridade, salários e cargos de liderança.
 
-![Dashboard Etnia](C:\Users\nayna\OneDrive\Documentos\Análise Data Hackers\imagens\dashboard-etnia.jpg)
+![Dashboard Etnia](imagens/dashboard-etnia.jpg)
 
 ---
 
